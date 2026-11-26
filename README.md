@@ -116,5 +116,3 @@ and WebRTC UDP); this prototype does not modify firewall settings.
 - https://github.com/s0d3s/PyAudioWPatch
 - https://aiortc.readthedocs.io/en/latest/api.html
 - https://www.bluetooth.com/learn-about-bluetooth/tech-overview/
-
-No code was copied from FlyingCarpet or BTAndroidApp.
